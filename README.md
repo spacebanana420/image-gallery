@@ -14,7 +14,7 @@ This repository contains some of my various image creations. It serves as a port
 **[Photography Gallery](md/photo.md)**
 <div align="center">
   <a href="md/photo.md"><img src="gallery/thumbnail/TripodInterior_DSC_0006.webp" width="32%" alt="Mimikyu and The Eye"></a>
-  <a href="md/photo.md"><img src="gallery/thumbnail/photo_remilia2.webp" width="32%" alt="Remilia"></a>
+  <a href="md/photo.md"><img src="gallery/thumbnail/AutumnEnd_DSC_0003.webp" width="32%" alt="Remilia in Autumn"></a>
   <a href="md/photo.md"><img src="gallery/thumbnail/Madeira1_DSC_0094.webp" width="32%" alt="Above The Clouds"></a>
 </div>
 
@@ -32,7 +32,7 @@ This repository contains some of my various image creations. It serves as a port
 
 **[3D Gallery (Garry's Mod)](md/gmod.md)**
 <div align="center">
-  <a href="md/gmod.md"><img src="gallery/thumbnail/Kogasa Pumpkin 2.webp" width="32%" alt="Kogasa Pumpkin 2"></a>
+  <a href="md/gmod.md"><img src="gallery/thumbnail/Jack o' Tea.webp" width="32%" alt="Jack o' Tea"></a>
   <a href="md/gmod.md"><img src="gallery/thumbnail/Spinda Party.webp" width="32%" alt="Spinda Party"></a>
   <a href="md/gmod.md"><img src="gallery/thumbnail/Slowpoke Escape.webp" width="32%" alt="Slowpoke Escape"></a>
 </div>
