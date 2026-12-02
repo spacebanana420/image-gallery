@@ -3,9 +3,11 @@
 <div align="center">
   <a href="../../gallery/hq/SpookMaia_DSC_0004.jpg"><img src="../../gallery/web/SpookMaia_DSC_0004.webp" width=48% alt="Saint's Autumn"></a>
   <a href="../../gallery/hq/SpookMaia_DSC_0006.jpg"><img src="../../gallery/web/SpookMaia_DSC_0006.webp" width=48% alt="Saint and Mimikyu"></a>
+  <a href="../../gallery/hq/AutumnEnd_DSC_0003.jpg"><img src="../../gallery/web/AutumnEnd_DSC_0003.webp" width=48% alt="Remilia Autumn"></a>
   <a href="../../gallery/hq/SpookMaia_DSC_0008.jpg"><img src="../../gallery/web/SpookMaia_DSC_0008.webp" width=48% alt="Mimikyu and Boo"></a>
   <a href="../../gallery/hq/SpookGarden_DSC_0002.jpg"><img src="../../gallery/web/SpookGarden_DSC_0002.webp" width=48% alt="Autumn and Shuppet"></a>
   <a href="../../gallery/hq/SpookGarden_DSC_0005.jpg"><img src="../../gallery/web/SpookGarden_DSC_0005.webp" width=48% alt="Mimikyu's Autumn Haunting"></a>
+  <a href="../../gallery/hq/AutumnEnd_DSC_0006.jpg"><img src="../../gallery/web/AutumnEnd_DSC_0006.webp" width=48% alt="Mimikyu"></a>
   <a href="../../gallery/hq/photo_remilia2.jpg"><img src="../../gallery/web/photo_remilia2.webp" width=48% alt="Remilia"></a>
   <a href="../../gallery/hq/PortoYuukaRemi_DSC_0004.jpg"><img src="../../gallery/web/PortoYuukaRemi_DSC_0004.webp" width=48% alt="Remilia Tree"></a>
   <a href="../../gallery/hq/photo_encounter.jpg"><img src="../../gallery/web/photo_encounter.webp" width=48% alt="Yuuka's Encounter"></a>
