@@ -1,6 +1,7 @@
 ## Toy Photography Album (Outdoor)
 
 <div align="center">
+  <a href="../../gallery/hq/ChristmasSeiga_DSC_0006.jpg"><img src="../../gallery/web/ChristmasSeiga_DSC_0006.webp" width=48% alt="Seiga's Christmas"></a>
   <a href="../../gallery/hq/SeigaGenesis_DSC_0006.jpg"><img src="../../gallery/web/SeigaGenesis_DSC_0006.webp" width=48% alt="Seiga and Mimikyu"></a>
   <a href="../../gallery/hq/SeigaGenesis_DSC_0005.jpg"><img src="../../gallery/web/SeigaGenesis_DSC_0005.webp" width=48% alt="Seiga and Yuuka"></a>
   <a href="../../gallery/hq/SpookMaia_DSC_0004.jpg"><img src="../../gallery/web/SpookMaia_DSC_0004.webp" width=48% alt="Saint's Autumn"></a>
