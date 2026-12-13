@@ -3,6 +3,7 @@
 Below are some of my images I created on Garry's Mod.
 
 <div align="center">
+  <a href="../gallery/hq/Alice Graveyard.jpg"><img src="../gallery/web/Alice Graveyard.webp" width="45%" alt="Alice at The Graveyard"></a>
   <a href="../gallery/hq/Kogasa's Pumpkins.jpg"><img src="../gallery/web/Kogasa's Pumpkins.webp" width="45%" alt="Kogasa's Pumpkins"></a>
   <a href="../gallery/hq/Steamhappy Train.jpg"><img src="../gallery/web/Steamhappy Train.webp" width="45%" alt="The Steamhappy City"></a>
   <a href="../gallery/hq/Speaki Hobagi.jpg"><img src="../gallery/web/Speaki Hobagi.webp" width="45%" alt="Speaki's Hobagi"></a>
