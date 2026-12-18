@@ -1,6 +1,6 @@
 ## 3D Image Gallery (Garry's Mod)
 
-Below are some of my images I created on Garry's Mod.
+Below are some of my images I created using Garry's Mod. If an image uses 2D character portraits instead of 3D models, [it will be here instead](2d.md).
 
 <div align="center">
   <a href="../gallery/hq/Kogasa's Pumpkins.jpg"><img src="../gallery/web/Kogasa's Pumpkins.webp" width="45%" alt="Kogasa's Pumpkins"></a>
