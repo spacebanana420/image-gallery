@@ -1,6 +1,7 @@
 ## Toy Photography Album (Indoor)
 
 <div align="center">
+  <a href="../../gallery/hq/ChristmasTable_DSC_0003.jpg"><img src="../../gallery/web/ChristmasTable_DSC_0003.webp" width=48% alt="Seiga at The Christmas Table"></a>
   <a href="../../gallery/hq/GhostKitchen_DSC_0002.jpg"><img src="../../gallery/web/GhostKitchen_DSC_0002.webp" width=48% alt="Ghostly Kitchen"></a>
   <a href="../../gallery/hq/TripodInterior_DSC_0006.jpg"><img src="../../gallery/web/TripodInterior_DSC_0006.webp" width=48% alt="Mimikyu and The Eye"></a>
   <a href="../../gallery/hq/TripodInterior_DSC_0003.jpg"><img src="../../gallery/web/TripodInterior_DSC_0003.webp" width=48% alt="Mimikyu"></a>
